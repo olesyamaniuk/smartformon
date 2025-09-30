@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://quickflowlab.online/sitemap.xml
+Sitemap: https://smartformon.online/sitemap.xml
